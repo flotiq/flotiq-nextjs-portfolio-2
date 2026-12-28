@@ -2,7 +2,7 @@
 
 import React from 'react'
 import { Disclosure } from '@headlessui/react'
-import { MenuIcon, XIcon } from '@heroicons/react/outline'
+import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import { Image } from 'flotiq-components-react'
 import Link from 'next/link'
 
@@ -23,12 +23,12 @@ const Header = () => (
                             >
                                 <span className="sr-only">Open main menu</span>
                                 {open ? (
-                                    <XIcon
+                                    <XMarkIcon
                                         className="block h-6 w-6"
                                         aria-hidden="true"
                                     />
                                 ) : (
-                                    <MenuIcon
+                                    <Bars3Icon
                                         className="block h-6 w-6"
                                         aria-hidden="true"
                                     />
