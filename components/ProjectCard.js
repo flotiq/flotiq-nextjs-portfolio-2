@@ -9,7 +9,7 @@ const ProjectCard = ({ name, excerpt, image }) => (
         bordered={false}
         horizontal
         rounded="none"
-        additionalClasses={['flex mb-5 !bg-transparent']}
+        additionalClasses={['flex mb-5 bg-transparent!']}
     >
         <Card.Img
             src={image}
@@ -46,14 +46,14 @@ const ProjectCard = ({ name, excerpt, image }) => (
                                 'font-archivo',
                                 'font-normal',
                                 'uppercase',
-                                '!text-base',
+                                'text-base!',
                                 'tracking-wide',
                                 'md:-ml-20',
                                 'relative',
-                                'z-[1]',
-                                '!py-5 ',
-                                'lg:!py-3 ',
-                                'xl:!py-5',
+                                'z-1',
+                                'py-5! ',
+                                'lg:py-3! ',
+                                'xl:py-5!',
                             ].join(' '),
                         ]}
                     />

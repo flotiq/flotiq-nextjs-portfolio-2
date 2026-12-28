@@ -18,7 +18,7 @@ const HomeContent = ({ projectsData }) => (
                 <Header
                     level={2}
                     additionalClasses={[
-                        'font-lora uppercase !text-xl mb-3 !p-0',
+                        'font-lora uppercase text-xl! mb-3 p-0!',
                     ]}
                 >
                     {topHeader}
@@ -26,14 +26,14 @@ const HomeContent = ({ projectsData }) => (
                 <div>
                     <Header
                         additionalClasses={[
-                            '!p-0 uppercase font-archivo tracking-widest !text-7xl md:!text-8xl',
+                            'p-0! uppercase font-archivo tracking-widest text-7xl! md:text-8xl!',
                         ]}
                     >
                         {mainHeader1}
                     </Header>
                     <Header
                         additionalClasses={[
-                            '!p-0 uppercase font-archivo tracking-widest !text-7xl md:!text-8xl',
+                            'p-0! uppercase font-archivo tracking-widest text-7xl! md:text-8xl!',
                         ]}
                     >
                         {mainHeader2}

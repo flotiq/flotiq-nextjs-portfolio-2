@@ -17,17 +17,17 @@ const Contact = ({
         <SocialMediaIcons
             additionalClass={['flex-wrap sm:flex-nowrap space-x-1 sm:space-x-2 justify-center md:justify-between']}
             iconAdditionalClass={['']}
-            iconImageAdditionalClass={['!h-6 !w-6']}
+            iconImageAdditionalClass={['h-6! w-6!']}
         />
         <div className="relative mt-8">
             <Image url={contactFormImage} additionalClasses={['w-full']} rounded="3xl" alt="Let's WOrk together" />
-            <div className="absolute top-0 left-0 h-full w-full bg-gradient-to-br
+            <div className="absolute top-0 left-0 h-full w-full bg-linear-to-br
             from-white/75 to-transparent p-5 font-archivo uppercase tracking-widest"
             >
-                <Header additionalClasses={['!p-0 !text-2xl !leading-none']}>{headerText1}</Header>
-                <Header additionalClasses={['!p-0 !text-2xl !leading-none']}>{headerText2}</Header>
-                <Header additionalClasses={['!p-0 !text-2xl !leading-none']}>{headerText3}</Header>
-                <Header additionalClasses={['!p-0 !text-2xl !leading-none']}>{headerText4}</Header>
+                <Header additionalClasses={['p-0! text-2xl! leading-none!']}>{headerText1}</Header>
+                <Header additionalClasses={['p-0! text-2xl! leading-none!']}>{headerText2}</Header>
+                <Header additionalClasses={['p-0! text-2xl! leading-none!']}>{headerText3}</Header>
+                <Header additionalClasses={['p-0! text-2xl! leading-none!']}>{headerText4}</Header>
             </div>
         </div>
         <form action="#" method="POST" className="font-archivo space-y-2 flex flex-col mt-2">
@@ -46,7 +46,7 @@ const Contact = ({
                     name="message"
                     rows={1}
                     className="block w-full py-4 px-5 placeholder-gray bg-light-gray
-                    border-none uppercase italic rounded-[2rem] font-light"
+                    border-none uppercase italic rounded-4xl font-light"
                     placeholder={messageInputPlaceholder}
                     defaultValue=""
                 />
@@ -56,8 +56,8 @@ const Contact = ({
                     label={buttonLabel}
                     rounded="none"
                     size="lg"
-                    additionalClasses={['flex justify-center !py-4 !px-10 mt-3 uppercase '
-                    + '!text-base !font-light text-white bg-secondary w-full rounded-full']}
+                    additionalClasses={['flex justify-center py-4! px-10! mt-3 uppercase '
+                    + 'text-base! font-light! text-white bg-secondary w-full rounded-full']}
                 />
             </div>
         </form>
