@@ -14,7 +14,7 @@ const NotFoundContent = () => (
         <div className="py-32">
             <Header
                 additionalClasses={[
-                    '!p-0 uppercase font-archivo tracking-widest !text-7xl md:!text-7xl text-center',
+                    'p-0! uppercase font-archivo tracking-widest text-7xl! md:text-7xl! text-center',
                 ]}
             >
                 Page not found, sorry
@@ -31,14 +31,14 @@ const NotFoundContent = () => (
                                 'font-archivo',
                                 'font-normal',
                                 'uppercase',
-                                '!text-base',
+                                'text-base!',
                                 'tracking-wide',
                                 'md:-ml-20',
                                 'relative',
-                                'z-[1]',
-                                '!py-5',
-                                'lg:!py-3',
-                                'xl:!py-5',
+                                'z-1',
+                                'py-5!',
+                                'lg:py-3!',
+                                'xl:py-5!',
                             ].join(' '),
                         ]}
                     />

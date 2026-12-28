@@ -2,7 +2,7 @@
 
 import React from 'react'
 import { Disclosure } from '@headlessui/react'
-import { MenuIcon, XIcon } from '@heroicons/react/outline'
+import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import { Image } from 'flotiq-components-react'
 import Link from 'next/link'
 
@@ -18,17 +18,17 @@ const Header = () => (
                             {/* Mobile menu button */}
                             <Disclosure.Button
                                 className="inline-flex items-center justify-center
-                            p-2 rounded-md text-primary focus:outline-none focus:ring-2
+                            p-2 rounded-md text-primary focus:outline-hidden focus:ring-2
                             focus:ring-inset focus:ring-indigo-500"
                             >
                                 <span className="sr-only">Open main menu</span>
                                 {open ? (
-                                    <XIcon
+                                    <XMarkIcon
                                         className="block h-6 w-6"
                                         aria-hidden="true"
                                     />
                                 ) : (
-                                    <MenuIcon
+                                    <Bars3Icon
                                         className="block h-6 w-6"
                                         aria-hidden="true"
                                     />
@@ -40,7 +40,7 @@ const Header = () => (
                             className="flex-1 flex items-center justify-center
                         sm:items-stretch sm:justify-start order-2 sm:order-1"
                         >
-                            <div className="flex-shrink-0 flex items-center">
+                            <div className="shrink-0 flex items-center">
                                 <Link href="/">
                                     <Image
                                         url={logoUrl}
@@ -53,7 +53,7 @@ const Header = () => (
                             </div>
                         </div>
                         <div className="flex items-center order-1 sm:order-2">
-                            <div className="flex-shrink-0">
+                            <div className="shrink-0">
                                 <a
                                     href="mailto:hello@domain.com"
                                     className="
