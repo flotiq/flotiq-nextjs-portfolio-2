@@ -17,8 +17,8 @@ const ProjectPageContent = ({ data }) => (
                                 'font-archivo',
                                 'uppercase',
                                 'tracking-widest',
-                                '!text-4xl',
-                                'md:!text-6xl',
+                                'text-4xl!',
+                                'md:text-6xl!',
                                 'text-center',
                                 'lg:text-left',
                                 'lg:mb-10',
@@ -56,7 +56,7 @@ const ProjectPageContent = ({ data }) => (
                     <div className="pr-5 mb-3 lg:mb-0">
                         <Header
                             additionalClasses={[
-                                'font-archivo uppercase tracking-widest !text-2xl !p-0 lg:mb-5',
+                                'font-archivo uppercase tracking-widest text-2xl! p-0! lg:mb-5',
                             ]}
                         >
                             {data?.gallery_name || 'header'}
